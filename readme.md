@@ -27,7 +27,9 @@ Total dataset yang berhasil dikumpulkan berjumlah sekitar **29.000 komentar YouT
 
 ## 🌐 Demo Website
 
-Link Website: https://syukronjazila.github.io/Analisis-Sentimen-MBG/[https://syukronjazila.github.io/Analisis-Sentimen-MBG/]
+Link Website: 
+
+[https://syukronjazila.github.io/Analisis-Sentimen-MBG/](https://syukronjazila.github.io/Analisis-Sentimen-MBG/)
 
 Proyek ini juga telah dikembangkan menjadi **website prediksi sentimen interaktif** yang memungkinkan pengguna melakukan analisis sentimen secara langsung melalui browser.
 
