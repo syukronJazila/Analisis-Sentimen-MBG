@@ -3,3 +3,5 @@ sentiment-analysis-env/
 
 # Zip files
 *.zip
+
+onnx/

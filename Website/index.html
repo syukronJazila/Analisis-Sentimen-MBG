@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MBG Sentiment Analysis</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles/style.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest"></script>
+</head>
+
+<body onload="myFunction()">
+
+  <header class="navbar">
+    <div class="logo">MBG<span>Insight</span></div>
+<!-- 
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Tentang</a>
+      <a href="#">Prediksi</a>
+      <a href="#">Dataset</a>
+    </nav> -->
+  </header>
+
+  <main class="hero">
+
+    <!-- LEFT -->
+    <section class="glass-card intro">
+      <div class="badge">AI Sentiment Analysis</div>
+
+      <h1>
+        Analisis Sentimen Komentar YouTube Tentang
+        <span>Makan Bergizi Gratis</span>
+      </h1>
+
+      <p>
+        Website ini menggunakan model Deep Learning BiLSTM berbasis TensorFlow.js
+        untuk memprediksi sentimen komentar masyarakat Indonesia terhadap program MBG:
+        positif, netral, atau negatif secara langsung di browser.
+      </p>
+
+      <div class="stats">
+        <div class="stat-box">
+          <h3>29K+</h3>
+          <span>Data Komentar</span>
+        </div>
+
+        <div class="stat-box">
+          <h3>89%</h3>
+          <span>Akurasi</span>
+        </div>
+
+        <div class="stat-box">
+          <h3>3</h3>
+          <span>Kelas</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- RIGHT -->
+    <section class="glass-card predictor">
+
+      <h2>Prediksi Sentimen</h2>
+      <p class="mini-text">
+        Masukkan komentar terkait program MBG, lalu model akan
+        memprediksi sentimennya.
+      </p>
+
+      <div id="loaderlabel">Memuat model AI...</div>
+      <div id="loader"></div>
+
+      <div id="mainAPP" style="display:none;">
+        <textarea
+          id="input"
+          placeholder="Contoh: Program ini sangat membantu anak-anak sekolah..."
+        ></textarea>
+
+        <button class="button">
+          Analisis Sekarang
+        </button>
+
+        <div class="result-box">
+          Hasil prediksi akan muncul di sini
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer class="credit">
+    Built & Designed by <span>Muhammad Syukron Jazila</span>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/onnxruntime-web/dist/ort.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
