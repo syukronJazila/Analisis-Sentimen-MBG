@@ -153,7 +153,7 @@ Model/
 ## 1. Clone Repository
 
 ```
-git clone https://github.com/username/nama-repo.git
+git clone https://github.com/syukronJazila/Analisis-Sentimen-MBG.git
 cd nama-repo
 ```
 
